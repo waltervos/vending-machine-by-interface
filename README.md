@@ -1,5 +1,10 @@
 # TODO
 * Laat een gratis blikje vallen
+* Laat een blikje met prijs vallen
+* Cassière rekent af met voldoende krediet
+* Cassière rekent af met onvoldoende krediet
+* Cassière rekent af met te veel krediet
+* iets met de knop....
 
 
 
