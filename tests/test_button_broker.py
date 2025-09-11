@@ -21,11 +21,9 @@ class TestButtonBroker:
         self.fake_physical_button.press()
         self.button.tick()
 
-    def release_fake_physical_button(self):  # vergeet je live share niet uit te zetten
+    def release_fake_physical_button(self):
         self.fake_physical_button.state = ButtonState.UP
         self.button.tick()
-
-    # lib - button - dispenser
 
     def test_when_button_is_up_it_does_not_dispense(self):
         assert self.dispense_count == 0
